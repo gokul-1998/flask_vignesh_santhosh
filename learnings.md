@@ -21,3 +21,13 @@ We need virtual environments to:
 - Avoid version conflicts
 - Maintain a clean global Python environment
 - Facilitate collaboration on projects with different dependencies          
+
+5) how to install flask in virtual environment
+```bash
+pip install Flask
+```
+
+6) how to deactivate virtual environment
+```bash
+deactivate
+```
